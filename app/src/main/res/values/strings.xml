@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">unCute Snipping OCR</string>
+    <string name="accessibility_service_description">Hover over UI elements to capture text, or drag diagonally to OCR a screen region offline with Tesseract.</string>
+    <string name="notification_channel_name">unCute Snipping OCR</string>
+    <string name="notification_title">unCute Snipping OCR active</string>
+    <string name="notification_text">Edge handle ready</string>
+    <string name="notification_stop">Stop</string>
+
+    <string name="status_active">Active</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_enable">Enable</string>
+    <string name="btn_ready">Ready</string>
+    <string name="btn_capture">Grant</string>
+    <string name="btn_snip_now">Snip</string>
+    <string name="btn_pick_image">Image OCR</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_select_all_copy">All+Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_search">Google</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_swipe">Swipe</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_release_ram">Free RAM</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="perm_overlay">Overlay</string>
+    <string name="perm_accessibility">UI Hover</string>
+    <string name="perm_capture">Screen Capture</string>
+
+    <string name="section_handle">Edge Handle</string>
+    <string name="label_side">Side</string>
+    <string name="label_left">Left</string>
+    <string name="label_right">Right</string>
+    <string name="label_width">Width</string>
+    <string name="label_length">Length</string>
+    <string name="label_opacity">Opacity</string>
+    <string name="label_pos_y">Position Y</string>
+    <string name="label_drag_sens">Diag Sens</string>
+    <string name="label_text_size">Text Size</string>
+    <string name="label_auto_unload">Auto-free OCR RAM</string>
+
+    <string name="section_sandbox">Test &amp; Last Capture</string>
+    <string name="sandbox_sample">Sample invoice #4082 · Total $128.50 · Due Jan 15</string>
+    <string name="hint_capture">Drag from edge handle, pick image, or test OCR below.</string>
+    <string name="label_mode_swipe">Swipe chars to copy</string>
+    <string name="label_mode_edit">Editing text</string>
+    <string name="label_ocr_running">OCR…</string>
+    <string name="toast_copied">Copied</string>
+    <string name="toast_no_text">No text</string>
+    <string name="toast_ram_freed">RAM freed</string>
+    <string name="toast_need_overlay">Grant overlay first</string>
+    <string name="toast_need_capture">Enable UI Hover or Screen Capture</string>
+    <string name="toast_ocr_failed">OCR failed</string>
+
+    <string name="cd_close">Close overlay</string>
+    <string name="cd_copy">Copy text</string>
+    <string name="cd_select_all_copy">Select all and copy</string>
+    <string name="cd_share">Share text</string>
+    <string name="cd_search">Search on Google</string>
+    <string name="cd_toggle_edit">Toggle swipe or edit mode</string>
+    <string name="cd_resnip">Snip again</string>
+    <string name="cd_resize">Resize overlay</string>
+    <string name="cd_font_size">Adjust font size</string>
+    <string name="cd_drag_handle">Drag to move overlay</string>
+    <string name="cd_pick_image">Pick image for OCR</string>
+    <string name="cd_clear">Clear text</string>
+    <string name="cd_test_ocr">Run offline OCR on sample</string>
+    <string name="cd_toggle_service">Start or stop edge handle</string>
+</resources>

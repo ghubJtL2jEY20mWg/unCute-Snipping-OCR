@@ -1,0 +1,6 @@
+{
+  "name": "unCute Snipping OCR",
+  "description": "Compact floating edge snipping and offline FOSS OCR overlay tool",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
